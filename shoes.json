@@ -2,5 +2,14 @@
   {"name": "Adidas Ultrarun 5, light grey", "code": "mp000000025622534", "size": "12", "target": 2800},
   {"name": "Adidas Ultrarun 5, white/black", "code": "mp000000026371124", "size": "12", "target": 2800},
   {"name": "Adidas NRGY Fusion, navy", "code": "mp000000021395548", "size": "12", "target": 2100},
-  {"name": "Adidas Galaxy 7, dark blue", "code": "mp000000025622102", "size": "12", "target": 2600}
+  {"name": "Adidas Galaxy 7, dark blue", "code": "mp000000025622102", "size": "12", "target": 2600},
+  {"name": "Adidas Ultrarun 5, pale green", "code": "mp000000026370808", "size": "12", "target": 2800},
+  {"name": "Adidas Ultrarun 5, navy/red", "code": "mp000000025622588", "size": "12", "target": 2800},
+  {"name": "ASICS Gel-Contend 9, steel grey/yellow", "code": "mp000000026060108", "size": "12", "target": 2600},
+  {"name": "ASICS Gel-Contend 9, light grey/black", "code": "mp000000026703201", "size": "12", "target": 2600},
+  {"name": "ASICS Gel-Contend 9, white/cobalt blue", "code": "mp000000029641592", "size": "12", "target": 2600},
+  {"name": "ASICS Gel-Contend 9, black/green", "code": "mp000000026060099", "size": "12", "target": 2600},
+  {"name": "ASICS Gel-Excite 10, blue/yellow", "code": "mp000000026060050", "size": "12", "target": 3200},
+  {"name": "ASICS Gel-Excite 10, grey/aqua", "code": "mp000000026060022", "size": "12", "target": 3200},
+  {"name": "ASICS Gel-Excite 10, grey/black", "code": "mp000000026060035", "size": "12", "target": 3200}
 ]

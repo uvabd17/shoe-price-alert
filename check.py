@@ -60,6 +60,7 @@ def main():
     ALERT.unlink(missing_ok=True)
     messages, rows, failed = [], [], False
     for shoe in json.loads(Path("shoes.json").read_text()):
+        time.sleep(1)
         try:
             price, in_stock = read(fetch(shoe["code"]), shoe)
         except (OSError, ValueError, KeyError) as error:
