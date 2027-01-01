@@ -1,0 +1,39 @@
+name: Check shoe prices
+on:
+  schedule:
+    - cron: "37 5,13 * * *" # about 11:07 and 19:07 in India
+  workflow_dispatch:
+    inputs:
+      test_alert:
+        description: Send a test alert
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: price-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check.py
+        env:
+          TEST_ALERT: ${{ inputs.test_alert }}
+      - name: Open an issue if something changed
+        if: hashFiles('alert.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '\n@%s\n' "$GITHUB_REPOSITORY_OWNER" >> alert.md
+          gh issue create --title "Shoe alert $(TZ=Asia/Kolkata date '+%d %b %H:%M')" --body-file alert.md --assignee "$GITHUB_REPOSITORY_OWNER"
+      - name: Save prices
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json history.csv
+          git diff --cached --quiet || git commit -m "Update prices"
+          git push
+      - name: Report a failed check
+        run: test ! -f failed
