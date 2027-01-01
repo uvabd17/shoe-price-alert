@@ -11,5 +11,9 @@
   {"name": "ASICS Gel-Contend 9, black/green", "code": "mp000000026060099", "size": "12", "target": 2600},
   {"name": "ASICS Gel-Excite 10, blue/yellow", "code": "mp000000026060050", "size": "12", "target": 3200},
   {"name": "ASICS Gel-Excite 10, grey/aqua", "code": "mp000000026060022", "size": "12", "target": 3200},
-  {"name": "ASICS Gel-Excite 10, grey/black", "code": "mp000000026060035", "size": "12", "target": 3200}
+  {"name": "ASICS Gel-Excite 10, grey/black", "code": "mp000000026060035", "size": "12", "target": 3200},
+  {"name": "Adidas Ultrarun 5, all black", "code": "mp000000023553453", "size": "12", "target": 3500},
+  {"name": "Adidas Ultrarun 5, black with white stripes", "code": "mp000000023553273", "size": "12", "target": 3500},
+  {"name": "ASICS Gel-Contend 9, black/citron", "code": "mp000000029641572", "size": "12", "target": 2600},
+  {"name": "ASICS Gel-Excite 10, black/feather grey", "code": "mp000000026060018", "size": "12", "target": 3200}
 ]
